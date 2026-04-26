@@ -1,0 +1,13 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 07:53:03 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57464 Accepted
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57464 [404]: GET /
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57464 Closing
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57468 Accepted
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57468 [404]: GET /favicon.ico
+[Sun Apr 26 07:53:04 2026] 127.0.0.1:57468 Closing

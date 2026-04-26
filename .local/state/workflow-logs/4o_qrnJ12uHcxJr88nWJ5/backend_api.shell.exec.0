@@ -1,0 +1,46 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:19:16 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58210 Accepted
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58210 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/block
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58210 Closing
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58220 Accepted
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58220 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/block
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58220 Closing
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58232 Accepted
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58232 [403]: GET /api/client/me
+[Sun Apr 26 08:19:44 2026] 127.0.0.1:58232 Closing
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58238 Accepted
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58238 [403]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/unblock
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58238 Closing
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58242 Accepted
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58242 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/unblock
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58242 Closing
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58250 Accepted
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58250 [409]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/unblock
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58250 Closing
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58262 Accepted
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58262 [404]: POST /api/admin/users/FAKEID/block
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58262 Closing
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58270 Accepted
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58270 [200]: GET /api/client/me
+[Sun Apr 26 08:19:45 2026] 127.0.0.1:58270 Closing
+[Sun Apr 26 08:27:25 2026] 127.0.0.1:38322 Accepted
+[Sun Apr 26 08:27:25 2026] 127.0.0.1:38322 [200]: POST /api/admin/login
+[Sun Apr 26 08:27:25 2026] 127.0.0.1:38322 Closing
+[Sun Apr 26 08:27:25 2026] 127.0.0.1:38324 Accepted
+[Sun Apr 26 08:27:25 2026] 127.0.0.1:38324 [401]: POST /api/admin/login
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38324 Closing
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38332 Accepted
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38332 [401]: POST /api/admin/login
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38332 Closing
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38338 Accepted
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38338 [200]: POST /api/admin/login
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38338 Closing
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38352 Accepted
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38352 [200]: GET /api/admin/me
+[Sun Apr 26 08:27:26 2026] 127.0.0.1:38352 Closing

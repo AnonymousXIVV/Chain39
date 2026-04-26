@@ -1,0 +1,136 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 05:25:58 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47476 Accepted
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47476 [401]: GET /api/client/transactions
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47476 Closing
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47486 Accepted
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47486 [200]: POST /api/client/login
+[Sun Apr 26 05:26:29 2026] 127.0.0.1:47486 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47496 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47496 [200]: GET /api/client/transactions?limit=10&offset=0
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47496 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47508 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47508 [200]: GET /api/client/transactions?limit=10&offset=10
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47508 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47516 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47516 [200]: GET /api/client/transactions?limit=10&offset=20
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47516 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47528 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47528 [200]: GET /api/client/transactions?type=Withdrawal
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47528 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47542 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47542 [200]: GET /api/client/transactions?asset=BTC
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47542 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47552 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47552 [200]: GET /api/client/transactions?type=Trade&asset=USDT
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47552 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47566 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47566 [400]: GET /api/client/transactions?limit=0
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47566 Closing
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47580 Accepted
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47580 [400]: GET /api/client/transactions?offset=-1
+[Sun Apr 26 05:26:31 2026] 127.0.0.1:47580 Closing
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47588 Accepted
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47588 [200]: GET /api/client/transactions?limit=9999
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47588 Closing
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47604 Accepted
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47604 [200]: POST /api/client/login
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47604 Closing
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47608 Accepted
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47608 [200]: GET /api/client/transactions
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47608 Closing
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47622 Accepted
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47622 [200]: GET /api/client/transactions?limit=5
+[Sun Apr 26 05:26:32 2026] 127.0.0.1:47622 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51368 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51374 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51368 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51368 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51382 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51374 [200]: GET /api/client/notifications
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51374 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51382 [200]: GET /api/client/me
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51382 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51394 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51394 [200]: GET /api/client/notifications
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51394 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51404 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51404 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51404 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51416 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51416 [200]: GET /api/client/me
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51416 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51424 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51424 [200]: GET /api/client/notifications
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51424 Closing
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51426 Accepted
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51426 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:26:59 2026] 127.0.0.1:51426 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36414 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36414 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36414 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36424 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36424 [200]: GET /api/client/me
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36424 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36438 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36454 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36438 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36438 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36454 [200]: GET /api/client/cards
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36454 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36468 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36482 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36468 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36468 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36490 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36482 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36482 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36498 Accepted
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36490 [200]: GET /api/client/me
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36490 Closing
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36498 [200]: GET /api/client/cards
+[Sun Apr 26 05:31:08 2026] 127.0.0.1:36498 Closing
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36512 Accepted
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36512 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36512 Closing
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36526 Accepted
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36526 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:09 2026] 127.0.0.1:36526 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58622 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58622 [200]: GET /api/client/me
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58622 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58624 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58634 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58624 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58624 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58634 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58634 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58638 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58638 [200]: GET /api/client/cards
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58638 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58640 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58640 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58640 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58648 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58648 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58648 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58660 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58660 [200]: GET /api/client/me
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58660 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58676 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58676 [200]: GET /api/client/cards
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58676 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58692 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58692 [200]: GET /api/client/notifications
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58692 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58702 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58702 [200]: GET /api/client/cards
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58702 Closing
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58704 Accepted
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58704 [200]: GET /api/client/transactions?limit=100
+[Sun Apr 26 05:31:18 2026] 127.0.0.1:58704 Closing

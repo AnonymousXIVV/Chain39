@@ -1,0 +1,37 @@
+Applied migrations: (none)
+Current schema version: 3
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+[Sun Apr 26 08:10:04 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45986 Accepted
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45986 [200]: GET /api/admin/users?search=alice+tester
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45986 Closing
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45992 Accepted
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45992 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:45992 Closing
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:46002 Accepted
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:46002 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:16 2026] 127.0.0.1:46002 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48880 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48880 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48880 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48896 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48896 [422]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48896 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48904 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48904 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48904 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48918 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48918 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48918 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48926 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48926 [400]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48926 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48942 Accepted
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48942 [404]: POST /api/admin/users/NONEXISTENT999/balances
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48942 Closing
+[Sun Apr 26 08:10:33 2026] 127.0.0.1:48946 Accepted
+[Sun Apr 26 08:10:34 2026] 127.0.0.1:48946 [200]: POST /api/admin/users/01KQ37R9PBCKNDE9MDNJQMQJYJ/balances
+[Sun Apr 26 08:10:34 2026] 127.0.0.1:48946 Closing
